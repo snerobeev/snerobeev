@@ -33,9 +33,6 @@
 Обучаю на учебном проекте **[Верный Друг](https://github.com/snerobeev/verny-drug)**: от ветки в Git до выкладки в рабочую базу.
 
 
-## 🌐Связаться со мной:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sergei-nerobeev)
 
 
 
